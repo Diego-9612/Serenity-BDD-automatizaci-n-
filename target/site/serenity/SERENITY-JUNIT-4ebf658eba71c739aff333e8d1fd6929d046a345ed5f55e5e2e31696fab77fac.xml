@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Gestion de Usuarios en la API de GoRest" skipped="0" tests="1" time="0.32" timestamp="2025-11-27 02:20:46"><testcase name="U1 - Crear un nuevo usuario con datos validos exitosamente"/></testsuite>
